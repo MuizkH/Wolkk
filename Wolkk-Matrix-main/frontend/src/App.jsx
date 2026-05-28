@@ -1,3 +1,4 @@
+import InfrastructureStatus from "./components/InfrastructureStatus";
 import React, { useState, useEffect, useRef } from 'react';
 import axios from 'axios';
 import { 
@@ -689,6 +690,7 @@ const App = () => {
   return (
     <div className="flex h-screen bg-brand-dark text-white overflow-hidden font-sans selection:bg-indigo-500/30 flex-col md:flex-row">
       {/* Mobile Dashboard Header */}
+      <InfrastructureStatus />
       <div className="md:hidden flex items-center justify-between px-6 py-4 border-b border-white/5 bg-[#080b14] z-50">
         <Logo />
         <button 
